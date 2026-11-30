@@ -1,0 +1,17 @@
+.Xil/
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.srcs/
+*.xpr
+*.bit
+*.dcp
+*.jou
+*.log
+*.pb
+*.wdb
+xsim.dir/
+vivado*.str
