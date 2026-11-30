@@ -17,6 +17,10 @@ Conecta la pantalla a **HDMI OUT (J8)**. La salida es vídeo digital DVI sobre H
 
 El saque arranca a **8 pasos/s**. Al devolver, la velocidad es **8, 12 o 16 pasos/s** según cuál de las tres casillas de recepción ocupe el paquete. Un fallo muestra **PAQUETE PERDIDO**.
 
+## Descargar el proyecto listo para Vivado
+
+[Descargar Chip UdeC para Nexys Video](descargas/Chip_UdeC_NexysVideo.zip?raw=true). Descomprime el ZIP y abre `Chip_UdeC.xpr` en Vivado. El ZIP también incluye `Chip_UdeC.bit` para programar la placa.
+
 ## Reconstruir el proyecto
 
 Necesitas **Vivado 2025.2** con soporte para **Artix-7**. El dispositivo de la Nexys Video es `xc7a200tsbg484-1`.
